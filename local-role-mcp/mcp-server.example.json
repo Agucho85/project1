@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "local-role-mcp": {
+      "command": "python",
+      "args": [
+        "${workspaceFolder}/local-role-mcp/src/server.py"
+      ]
+    }
+  }
+}
+
